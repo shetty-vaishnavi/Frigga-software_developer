@@ -240,7 +240,26 @@ Test coverage includes:
 npm run build
 ```
 
+---
 
+## AI Development Experience (Code0 VS Code Extension)
+
+I installed the **Code0 / CodeZero (`frigga.code0`)** VS Code extension and attempted to use it on this repository for the following tasks:
+
+1. Explaining the MongoDB `$facet` aggregation pipeline in `backend/src/controllers/incidentController.js`.
+2. Reviewing input validation and regex sanitization edge cases in `backend/src/middleware/validate.js` and `backend/src/utils/sanitize.js`.
+3. Drafting additional API validation tests in `backend/tests/incident.api.test.js`.
+4. Reviewing keyboard accessibility and form error states in `frontend/src/components/IncidentDetail.jsx` and `IncidentModal.jsx`.
+
+**Outcome & Issue Encountered:** During my attempts, Code0 requests took an unusually long time and did not return completed responses reliably on my setup, so I did not rely on unverified or incomplete outputs from those prompts. To stay within the deadline and ensure full understanding of every line of code, I completed and independently verified the implementation through:
+
+- **Automated API & DB tests (`npm test`):** 8/8 passing integration tests against `mongodb-memory-server` covering CRUD, validation errors, regex-safe search, status/MTTR transitions, timeline/action items, and `$facet` stats.
+- **Bug fix identified & verified:** Found that clicking the **Active Incidents** and **Critical (SEV-1)** KPI cards did not match their displayed unresolved counts; added `status=active` server-side filtering and wired both cards to it.
+- **Production build & smoke test:** Verified `npm run build` succeeds cleanly and probed `/api/health`, `/api/incidents?sort=severity`, and `/api/incidents/stats` against seeded data.
+
+I am happy to walk through any part of the codebase live and share feedback on the Code0 latency I observed.
+
+---
 
 ## Known Limitations & Future Improvements
 
