@@ -240,33 +240,7 @@ Test coverage includes:
 npm run build
 ```
 
----
 
-## Screenshots & Demo
-
-> **Before submitting:** Start the app in demo mode, capture 2–3 screenshots into `docs/screenshots/`, and embed them below (or add a Loom/YouTube walkthrough link).
-
-- Dashboard Overview: `docs/screenshots/dashboard.png` *(add screenshot)*
-- Incident Detail Drawer & Timeline: `docs/screenshots/detail-drawer.png` *(add screenshot)*
-- Report New Incident Modal: `docs/screenshots/report-modal.png` *(add screenshot)*
-- Live Demo / Walkthrough Video: `<add link if deployed or recorded>`
-
----
-
-## AI Development Experience (Code0 VS Code Extension)
-
-> **Action required before submission:** Install [Code0 on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=frigga.code0) and use it directly on **3–5 real tasks** in this repository. Replace the placeholders below with your **actual** observations, prompts, independent checks, and final outcomes.
-
-Suggested tasks to inspect, improve, or test using Code0 in VS Code:
-
-| # | Development Task | How Code0 Helped | What I Independently Verified | Final Outcome |
-| --- | --- | --- | --- | --- |
-| 1 | *[e.g., Codebase walkthrough & architecture review of `backend/src/controllers/incidentController.js`]* | *[Document what Code0 explained or suggested]* | *[Document how you checked the `$facet` pipeline / route order / query behavior]* | *[Document final change or takeaway]* |
-| 2 | *[e.g., Input validation & edge-case review in `backend/src/middleware/validate.js`]* | *[Document Code0 suggestion]* | *[Document test cases you ran via `npm test` or curl]* | *[Document final outcome]* |
-| 3 | *[e.g., React component refactor or accessibility review of `IncidentDetail.jsx`]* | *[Document Code0 suggestion]* | *[Document browser checks you performed]* | *[Document final outcome]* |
-| 4 | *[e.g., Writing an additional test case in `backend/tests/incident.api.test.js`]* | *[Document Code0 assistance]* | *[Document test output you observed]* | *[Document final outcome]* |
-
----
 
 ## Known Limitations & Future Improvements
 
